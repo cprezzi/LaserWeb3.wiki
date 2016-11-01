@@ -1,6 +1,4 @@
-This repo is for my development for LaserWeb3.
-
-New features:
+New features for LaserWeb3:
 - Compatible with GRBL >= v1.1d
 - Additional support for feed and spindle/laser PWM overrides of GRBL >= v1.1
 - Support for overrides with Smoothieware will follow.
